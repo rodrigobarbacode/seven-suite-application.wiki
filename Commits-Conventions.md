@@ -1,5 +1,3 @@
-Here are some conventions and best practices for writing clear and meaningful Git commit messages, including prefixes, content structure, and examples:
-
 ## **Git Commit Message Conventions**
 
 ### **1. Prefixes**
@@ -101,5 +99,3 @@ Fixes #1234
 - **Avoid generic messages**: Avoid commit messages like `update`, `fix bug`, or `small changes`. Be specific and provide context.
 - **Keep commits small and atomic**: Each commit should focus on one specific change or issue. If you need to introduce multiple changes, consider making separate commits for each.
 - **Link to issues**: If your commit addresses or closes a specific issue, reference it in the footer of your commit message. For example, `Fixes #123` automatically closes the issue when merged.
-
-By following these conventions, you'll maintain a clear and meaningful Git commit history that helps your team understand the changes and the reasoning behind them.
